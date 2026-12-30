@@ -51,3 +51,11 @@ python -m playwright install chromium
 python tests/browser.py
 python tests/dynamic.py
 ```
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE)。
+
+## 友情链接
+
+- [LINUX DO](https://linux.do/) · 真诚、友善、团结、专业
