@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Loops 中文助手",
+  "version": "0.3.3",
+  "description": "汉化 Stitch Loop 界面，使用浏览器本地模型翻译英文建议和指标。点击扩展图标切换中英文。非 Google 官方扩展。",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/zh-16.png",
+    "20": "icons/zh-20.png",
+    "24": "icons/zh-24.png",
+    "32": "icons/zh-32.png",
+    "40": "icons/zh-40.png",
+    "48": "icons/zh-48.png",
+    "64": "icons/zh-64.png",
+    "128": "icons/zh-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/zh-16.png",
+      "20": "icons/zh-20.png",
+      "24": "icons/zh-24.png",
+      "32": "icons/zh-32.png",
+      "40": "icons/zh-40.png",
+      "48": "icons/zh-48.png"
+    },
+    "default_title": "Loops 中文助手 · 点击切换中英文"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://stitch.google.com/loop",
+        "https://stitch.google.com/loop/*",
+        "https://stitch.google.com/u/*/loop",
+        "https://stitch.google.com/u/*/loop/*",
+        "https://jules-web.uc.r.appspot.com/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_start",
+      "js": ["zh-CN.js", "integrations.js", "chinese.js", "dynamic.js", "content.js"]
+    }
+  ]
+}

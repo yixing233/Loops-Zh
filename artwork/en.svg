@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Loops 中文助手 · English</title>
+  <defs>
+    <linearGradient id="tile" x1=".18" y1="0" x2=".85" y2="1">
+      <stop stop-color="#60728c"/>
+      <stop offset="1" stop-color="#28334b"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#c0d7ff" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#718cb5" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".6" y2="1">
+      <stop stop-color="#e1f0ff"/>
+      <stop offset="1" stop-color="#a4d0ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="126" height="126" rx="33" fill="url(#tile)" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 37H23V91H50M23 64H45" stroke="#fff"/>
+    <path d="M72 91V37L105 91V37" stroke="url(#ink)"/>
+  </g>
+</svg>

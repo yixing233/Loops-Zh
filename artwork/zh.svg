@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Loops 中文助手</title>
+  <defs>
+    <linearGradient id="tile" x1=".18" y1="0" x2=".85" y2="1">
+      <stop stop-color="#08776b"/>
+      <stop offset=".53" stop-color="#06554f"/>
+      <stop offset="1" stop-color="#03373b"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#83f2cd" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#168c7e" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="26" y1="78" x2="98" y2="43">
+      <stop stop-color="#28e5ca"/>
+      <stop offset=".54" stop-color="#75f8b3"/>
+      <stop offset="1" stop-color="#d2ff82"/>
+    </linearGradient>
+    <linearGradient id="under" gradientUnits="userSpaceOnUse" x1="60" y1="32" x2="67" y2="64">
+      <stop stop-color="#f7fffc"/>
+      <stop offset=".51" stop-color="#f7fffc"/>
+      <stop offset=".56" stop-color="#64cbb4"/>
+      <stop offset="1" stop-color="#f7fffc"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="68" y1="85" x2="80" y2="82">
+      <stop stop-color="#098a78"/>
+      <stop offset="1" stop-color="#098a78" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="126" height="126" rx="33" fill="url(#tile)" stroke="url(#edge)" stroke-width="2"/>
+  <g fill="none" stroke-width="16" stroke-linecap="round">
+    <path d="M64 23V105" stroke="url(#under)"/>
+    <g transform="rotate(-13 64 64)">
+      <rect x="24" y="43" width="80" height="42" rx="21" stroke="url(#ribbon)"/>
+      <path d="M61 85H83" stroke="url(#fold)" stroke-linecap="butt"/>
+    </g>
+    <path d="M64 69V105" stroke="#f7fffc" stroke-linecap="butt"/>
+  </g>
+</svg>
